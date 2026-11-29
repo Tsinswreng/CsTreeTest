@@ -10,7 +10,7 @@
 		<!-- 類型別名（str/nil/CT 等）由本檔案統一分發給本目錄下全部工程，
 		     以免各工程各寫一份。 -->
 		<Compile Include="$(MSBuildThisFileDirectory)TypeAlias.cs" />
-		<PackageReference Include="Tsinswreng.CsCore" Version="0.0.1-alpha" />
+		<ProjectReference Include="../../../CsCore/proj/Tsinswreng.CsCore/Tsinswreng.CsCore.csproj" />
 		<!-- <PackageReference Include="Tsinswreng.CsU128Id" Version="0.0.1-alpha" /> -->
 	</ItemGroup>
 	<!-- 注意：本目錄下不再引用任何依賴注入套件。
